@@ -2,7 +2,7 @@
 # 🛡️📹 AI-Powered Industrial Safety Surveillance System
 ---
 
-**Category:** Industry Defined Problem   |  **Organization:** Jyoti CNC Automation, Rajkot 
+**Category:** Industry Defined Problem   |  
 
 ![AI CCTV Surveillance · Streamlit_page-0001](https://github.com/user-attachments/assets/58a5799f-b7a4-47f7-b165-b4078429a1ea) ![AI CCTV Surveillance · Streamlit2_page-0001](https://github.com/user-attachments/assets/452a0632-cbe2-4a3b-b6ee-3c876327804f)
 
@@ -106,30 +106,6 @@ streamlit run app.py
 
 ---
 
-## 👨‍💻 Team Details
-
-**Group ID:** G00171
-
-| Name             | Email                                                                       |
-| ---------------- | --------------------------------------------------------------------------- |
-| Kushal A. Parekh | [22ce113@svitvasad.ac.in](mailto:22ce113@svitvasad.ac.in)                   |
-| Darshan Pardeshi | [darshanpardeshi1654@gmail.com](mailto:darshanpardeshi1654@gmail.com)       |
-| Param V. Jani    | [janiparam61@gmail.com](mailto:janiparam61@gmail.com)                       |
-| Darshan Panchal  | [mpdarshanpanchal001031@gmail.com](mailto:mpdarshanpanchal001031@gmail.com) |
-| Jaymin Raval     | [ravaljaymin2908@gmail.com](mailto:ravaljaymin2908@gmail.com)               |
-
----
-
-## 🔮 Future Scope
-
-* 🔔 Voice/Email/SMS alert system
-* 🔗 Integration with ERP systems
-* 📊 Admin dashboard with analytics
-* 📤 Auto-upload violation clips
-* 📡 Multi-location camera support
-
----
-
 ## 🏆 Achievements
 
 * ✅ Used in **Real Industrial setup** at Jyoti CNC
@@ -138,29 +114,8 @@ streamlit run app.py
 
 ---
 
-## 📜 License
-
-For **Academic and Research use** only.
 
 ---
-
-## 🙏 Acknowledgements
-
-* [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
-* [OpenCV](https://opencv.org)
-* [Streamlit](https://streamlit.io)
-* Jyoti CNC Automation Pvt. Ltd.
-* SVIT Vasad
-
----
-
-## 📬 Contact
-
-📧 [janiparam61@gmail.com](mailto:janiparam61@gmail.com)
-📧 [darshanpardeshi1654@gmail.com](mailto:darshanpardeshi1654@gmail.com)
-📧 [22ce113@svitvasad.ac.in](mailto:22ce113@svitvasad.ac.in)
-📧 [mpdarshanpanchal001031@gmail.com](mailto:mpdarshanpanchal001031@gmail.com)
-📧 [ravaljaymin2908@gmail.com](mailto:ravaljaymin2908@gmail.com)
 
 <img width="709" height="186" alt="image" src="https://github.com/user-attachments/assets/9afae834-e0bd-4a0f-9b6a-919b491df72d" />
 
