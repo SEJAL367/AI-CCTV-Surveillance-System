@@ -77,7 +77,7 @@ Using advanced **Deep Learning models** and **Computer Vision**, the system ensu
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/darshan1654/AI-PPE-Detection.git
+git clone https://github.com/SEJAL367/AI-CCTV-Surveillance-System.git
 
 # 2. Create and activate a virtual environment
 python -m venv venv
@@ -103,14 +103,6 @@ streamlit run app.py
 ├── packages.txt         # packages
 └── runtime.txt          # For deployment (e.g., Heroku)
 ```
-
----
-
-## 🏆 Achievements
-
-* ✅ Used in **Real Industrial setup** at Jyoti CNC
-* 🎓 Presented at **College-level expo**
-* 📡 Successfully tested with **Live Camera feeds**
 
 ---
 
